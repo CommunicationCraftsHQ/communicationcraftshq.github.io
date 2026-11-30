@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "in.communicationcrafts.marketingcalendar",
+      "sha256_cert_fingerprints": [
+        "32:53:F8:6D:FE:03:F4:18:3E:52:48:BD:24:49:95:40:65:C4:89:4B:9E:B5:56:0B:56:03:FB:56:3C:76:0C:26"
+      ]
+    }
+  }
+]
